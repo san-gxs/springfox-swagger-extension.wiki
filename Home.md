@@ -22,12 +22,12 @@
 
 ## How to use
 
-[1.0.0-SNAPSHOT Demo](https://github.com/luffytalory/srpingfox-swagger-extension/tree/master/springfox-swagger-extension-demo)
+[1.0.3 Demo](https://github.com/luffytalory/springfox-swagger-extension-demo)
 
 
 ## Versions
 
-- 1.0.0-SNAPSHOT
+- 1.0.3
     1. 自动生成dubbo接口文档，同springfox 的JSON API
     2. 接口支持调试，支持泛型调用，解决接口方法多对象传参以及方法重载的问题
     3. 兼容alibaba dubbo 和 apache dubbo
